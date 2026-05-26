@@ -1,11 +1,11 @@
-# Sales-Analysis
-Sales Analysis Dashboard 📊
+
+# Sales Analysis Dashboard 
 
 An interactive Sales Analysis Dashboard built using Excel and MySQL to analyze business performance, customer trends, product sales, and revenue distribution.
 
 This project focuses on converting raw sales data into meaningful business insights through data analysis and dashboard visualization.
 
-🚀 Project Overview
+ Project Overview
 
 The dashboard provides a complete overview of:
 
@@ -24,11 +24,11 @@ SQL Analysis
 Excel Dashboard Design
 Business Insight Generation
 Data Visualization
-🛠️ Technologies Used
+ Technologies Used
 MySQL — Data storage & analysis
 Microsoft Excel — Dashboard creation & visualization
-📈 Dashboard Features
-📅 Monthly Revenue Analysis
+ Dashboard Features
+ Monthly Revenue Analysis
 
 Tracks revenue performance across different months to identify sales trends.
 
